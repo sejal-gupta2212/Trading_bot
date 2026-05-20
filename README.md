@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Binance Futures Testnet Trading Bot
 
 A Python CLI trading bot for Binance Futures Testnet.
@@ -19,3 +20,6 @@ A Python CLI trading bot for Binance Futures Testnet.
 
 ```bash
  git clone <your_repo_link>
+=======
+# Trading_bot
+>>>>>>> f423866eb9394c0e877e6a9fec2e78de3814a279
